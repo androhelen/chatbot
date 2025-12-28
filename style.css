@@ -1,0 +1,20 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f6f9;
+    text-align: center;
+    padding-top: 40px;
+}
+
+/* Dialogflow Messenger Customization */
+df-messenger {
+    --df-messenger-bot-message: #e3f2fd;
+    --df-messenger-button-titlebar-color: #2c7be5;
+    --df-messenger-chat-background-color: #ffffff;
+    --df-messenger-font-color: #000000;
+    --df-messenger-user-message: #d1e7dd;
+    
+  --df-messenger-bot-avatar: url('https://media.istockphoto.com/id/1401811766/vector/a-cute-round-robot-wearing-a-stethoscope-new-technologies-and-lifestyle.jpg?s=612x612&w=0&k=20&c=KcnoJHezDoLSrUMXHpAP4KBjxMd2XECUHG0irdLyhmE=');
+  --df-messenger-chat-icon: url('https://media.istockphoto.com/id/1401811766/vector/a-cute-round-robot-wearing-a-stethoscope-new-technologies-and-lifestyle.jpg?s=612x612&w=0&k=20&c=KcnoJHezDoLSrUMXHpAP4KBjxMd2XECUHG0irdLyhmE=');
+}
+
+
